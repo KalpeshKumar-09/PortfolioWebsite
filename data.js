@@ -232,6 +232,6 @@ const portfolioData = {
         href: "mailto:sutharkalpesh101@gmail.com",
       },
     ],
-    copyright: "© 2026 Kalpesh Kumar. Built with HTML, CSS & JavaScript.",
+    copyright: "© 2026 Kalpesh Kumar.",
   },
 };

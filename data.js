@@ -1,196 +1,112 @@
 const portfolioData = {
   brand: {
     logo: "KK",
-    accent: ".",
-    fileLabel: "portfolio.jsx"
   },
   meta: {
-    siteTitle: "Kalpesh Kumar | Frontend Developer",
     homeTitle: "Portfolio | Kalpesh Kumar",
     contactTitle: "Contact | Kalpesh Kumar",
-    footerYear: "2026"
   },
-  navigation: [
-    { label: "Home", href: "#home" },
-    { label: "About", href: "#about" },
-    { label: "Skills", href: "#skills" },
-    { label: "Projects", href: "#projects" },
-    { label: "Experience", href: "#experience" }
-  ],
   hero: {
-    availability: "Open to opportunities",
-    intro: "Hi, I'm",
-    name: "Kalpesh Kumar",
-    typedPhrases: [
-      "Frontend Developer",
-      "Full Stack Developer",
-      "React.js Developer",
-      "TypeScript Developer",
-      "MERN Stack Learner"
-    ],
+    intro: "Hello, I'm",
+    name: "Kalpesh",
     description:
-      "Frontend-focused developer open to Frontend and Full Stack roles. I build responsive React.js, TypeScript, and React Native interfaces with clean UI, REST API integration, and practical product thinking.",
+      "Frontend Developer specializing in React.js, React Native, and TypeScript, with production applications live on the Google Play Store.",
     primaryCta: {
       label: "View My Work",
-      href: "#projects"
+      href: "#projects",
     },
     secondaryCta: {
       label: "View Resume",
-      href: "https://drive.google.com/file/d/YOUR_RESUME_FILE_ID/view?usp=sharing",
-      download: false
+      href: "https://drive.google.com/file/d/1zCwKJk9-YgCgd-8LtFmBvpXl39HSaKfg/view?usp=sharing",
     },
-    stats: [
-      { value: "Frontend", label: "Primary Role" },
-      { value: "Full Stack", label: "Also Interested" },
-      { value: "React + APIs", label: "Core Skill" }
-    ],
-    codeLines: [
-      { indent: "", content: '<span class="c-kw">const</span> <span class="c-fn">Developer</span> = () =&gt; {' },
-      { indent: "pad", content: '  <span class="c-kw">return</span> (' },
-      { indent: "pad2", content: '    &lt;<span class="c-tag">Profile</span> <span class="c-attr">stack</span>=<span class="c-str">"React + TypeScript"</span>&gt;' },
-      { indent: "pad3", content: '      <span class="c-str">// reusable components</span>' },
-      { indent: "pad3", content: '      <span class="c-str">// REST API integration</span>' },
-      { indent: "pad3", content: '      <span class="c-str">// web and mobile UI</span>' },
-      { indent: "pad2", content: '    &lt;/<span class="c-tag">Profile</span>&gt;' },
-      { indent: "pad", content: '  );' },
-      { indent: "", content: "};" }
-    ],
-    codeTags: ["React", "TypeScript", "React Native"]
   },
   about: {
     sectionLabel: "About Me",
     title: "Clean frontend interfaces with reliable product flows",
     paragraphs: [
-      "I'm Kalpesh Kumar, a Computer Science graduate from Manipal University Jaipur with professional experience at Itech Solutions Pvt Ltd and Marwad Tech Pvt Ltd.",
-      "My work includes responsive dashboards, job portals, file management products, authentication flows, CRUD interfaces, data visualization screens, offline-first features, and performance-focused frontend improvements."
+      "I'm a Software Developer passionate about building modern, responsive, and user-friendly web and mobile applications.",
+      "I work with React.js, React Native, JavaScript, and TypeScript to turn ideas into functional digital products. I enjoy developing intuitive interfaces, integrating REST APIs, solving real-world problems, and writing clean, maintainable code.",
+      "With a background in Computer Science, I'm continuously expanding my expertise in full-stack development and AI integration. I believe in continuous learning, exploring new technologies, and building solutions that create meaningful impact.",
     ],
-    chips: [
-      "Rajasthan, India",
-      "Open to Remote",
-      "React.js + TypeScript",
-      "React Native",
-      "Available for Frontend Roles"
-    ],
-    photoLabel: "Kalpesh Kumar",
-    badges: ["CGPA 7.50", "React + TypeScript"]
   },
   skills: {
     sectionLabel: "What I Know",
     title: "My Tech Stack",
-    subtitle: "Tools I use for responsive web apps, mobile interfaces, dashboards, and API-driven screens.",
     categories: [
       {
-        title: "Frontend",
-        icon: "🎨",
-        items: [
-          { name: "HTML5", level: 92 },
-          { name: "CSS3", level: 88 },
-          { name: "JavaScript", level: 86 },
-          { name: "TypeScript", level: 82 },
-          { name: "React.js", level: 88 },
-          { name: "React Native", level: 76 }
-        ]
+        title: "Languages",
+        items: ["JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3"],
       },
       {
-        title: "Libraries & Tools",
-        icon: "🛠️",
+        title: "Frameworks & Libraries",
         items: [
-          { name: "Tailwind CSS", level: 84 },
-          { name: "Bootstrap", level: 80 },
-          { name: "Material UI", level: 78 },
-          { name: "Redux Toolkit", level: 76 },
-          { name: "Axios", level: 84 },
-          { name: "Git & GitHub", level: 82 }
-        ]
+          "React.js",
+          "React Native",
+          "Context API",
+          "Tailwind CSS",
+          "Material UI",
+          "Bootstrap",
+          "Axios",
+        ],
       },
       {
-        title: "Development Strengths",
-        icon: "⚡",
-        items: [
-          { name: "REST API Integration", level: 86 },
-          { name: "Responsive Web Apps", level: 90 },
-          { name: "Cross-Browser Compatibility", level: 82 },
-          { name: "UI/UX Implementation", level: 86 },
-          { name: "Performance Optimization", level: 80 },
-          { name: "Debugging", level: 84 }
-        ]
-      }
+        title: "APIs & Backend",
+        items: ["RESTful APIs", "Authentication", "RBAC", "CRUD Operations"],
+      },
+      {
+        title: "Tools",
+        items: ["Git", "GitHub", "Postman", "Figma", "WordPress"],
+      },
     ],
-    pills: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TypeScript",
-      "React",
-      "React.js",
-      "React Native",
-      "Tailwind CSS",
-      "Bootstrap",
-      "Material UI",
-      "Redux Toolkit",
-      "Axios",
-      "Git",
-      "GitHub",
-      "Postman",
-      "REST APIs",
-      "Responsive UI",
-      "Debugging"
-    ]
   },
   projects: {
     sectionLabel: "What I've Built",
     title: "Featured Projects",
-    subtitle: "Selected work across React, TypeScript, REST APIs, dashboards, and mobile-ready interfaces.",
     items: [
       {
-        title: "Career Setu",
+        title: "Secure Nest – Society Management",
         description:
-          "Responsive job portal for web and mobile workflows where users can browse, search, apply for jobs, and track applications through a focused dashboard.",
+          "Resident app and admin dashboard where society admins manage flats, residents, parking, vehicles, visitors, and staff.",
         highlights: [
-          "Built reusable React.js and TypeScript UI components from UI/UX designs.",
-          "Integrated REST APIs for job listings, authentication, and application submissions.",
-          "Created a dashboard for application status, recent activity, and user tracking.",
-          "Improved performance through efficient state handling and API usage."
+          "Real-time visitor approval, staff entry/exit logs, SOS alerts, and society notices.",
         ],
-        tags: ["React.js", "TypeScript", "REST APIs", "Dashboard"],
-        liveUrl: "#",
+        tags: ["React Native", "React.js", "TypeScript", "REST APIs"],
+        liveUrl:
+          "https://play.google.com/store/apps/details?id=com.securenestsn&hl=en_IN",
         githubUrl: "#",
-        featured: true,
-        badge: "Featured",
-        icon: "grid"
+        badge: "Play Store",
+        icon: "shield",
       },
       {
-        title: "Team Vault",
+        title: "Career Setu – Jobs & Hiring App",
         description:
-          "File management solution across web and mobile platforms with consistent dashboards, reusable components, and offline-first access.",
+          "Job portal connecting job seekers and employers across India.",
         highlights: [
-          "Developed web and mobile interfaces with React.js, React Native, and TypeScript.",
-          "Built responsive dashboards for a consistent Android, iOS, and web experience.",
-          "Implemented offline support so users can access files without internet.",
-          "Added automatic sync behavior when connectivity returns."
+          "Search filters (skills, location, qualification), profile & resume builder, application tracking.",
+          "REST APIs for listings, login/sign-up, applications, and real-time job alerts.",
         ],
-        tags: ["React Native", "TypeScript", "Offline Sync", "Mobile App"],
-        liveUrl: "#",
+        tags: ["React.js", "React Native", "TypeScript", "REST APIs"],
+        liveUrl:
+          "https://play.google.com/store/apps/details?id=com.careersetu&hl=en_IN",
         githubUrl: "#",
-        featured: false,
-        icon: "cloud"
+        badge: "Play Store",
+        icon: "grid",
       },
       {
-        title: "Responsive Dashboard Work",
+        title: "Team Vault – Gallery Sync",
         description:
-          "Professional frontend work across client websites, dashboards, CRUD flows, authentication screens, and data visualization interfaces.",
+          "Web portal and mobile app where admins create folders, upload files, add users, and assign view-only or edit permissions.",
         highlights: [
-          "Converted UI/UX designs into scalable, reusable frontend components.",
-          "Integrated APIs and collaborated with backend teams on feature delivery.",
-          "Fixed UI bugs, broken layouts, and browser compatibility issues."
+          "Online/offline sync with in-app file preview; files shareable via email and WhatsApp.",
         ],
-        tags: ["React", "Dashboards", "CRUD", "Authentication"],
-        liveUrl: "#",
+        tags: ["React.js", "React Native", "TypeScript", "Offline Sync"],
+        liveUrl:
+          "https://play.google.com/store/apps/details?id=com.sales_manager&hl=en_IN",
         githubUrl: "#",
-        featured: false,
-        icon: "dashboard"
-      }
-    ]
+        badge: "Play Store",
+        icon: "cloud",
+      },
+    ],
   },
   experience: {
     sectionLabel: "Resume",
@@ -202,14 +118,14 @@ const portfolioData = {
         company: "Itech Solutions Pvt Ltd",
         meta: "Full-time",
         description:
-          "Building responsive websites, dashboards, and applications using React.js, TypeScript, and React Native with a focus on clean UI and smooth user experience.",
+          "Develop and maintain 3 production apps live on Google Play Store (Secure Nest, Career Setu, Team Vault), owning both the React Native mobile apps and their React.js + TypeScript admin dashboards end to end.",
         bullets: [
-          "Develop reusable frontend components and integrate APIs for fast, scalable products.",
-          "Convert UI/UX designs into clean, maintainable, and scalable frontend code.",
-          "Debug frontend issues, participate in code reviews, and follow coding best practices.",
-          "Collaborate with designers and backend developers in an Agile environment."
+          "Convert Figma designs into pixel-accurate, responsive UI using reusable, maintainable components.",
+          "Integrate RESTful APIs with Axios for login/sign-up, listings, file uploads, and real-time alerts.",
+          "Build role-based access control (RBAC) so admins, residents, guards, and team members see only what they're permitted to.",
+          "Work with designers, backend developers, and QA to scope features, fix user-reported issues, and ship regular releases.",
         ],
-        tags: ["React.js", "TypeScript", "React Native", "APIs"]
+        tags: ["React Native", "React.js", "TypeScript", "REST APIs"],
       },
       {
         date: "Mar 2025 - May 2025",
@@ -221,30 +137,26 @@ const portfolioData = {
         bullets: [
           "Built real-time data interactions through RESTful API integration.",
           "Worked with backend teams on API design and frontend feature implementation.",
-          "Fixed UI bugs, broken layouts, and errors while improving team communication."
+          "Fixed UI bugs, broken layouts, and errors while improving team communication.",
         ],
-        tags: ["React", "REST APIs", "Git", "Debugging"]
+        tags: ["React", "REST APIs", "Git", "Debugging"],
       },
       {
-        date: "2020 - 2024",
-        title: "Bachelor of Technology - Computer Science",
-        company: "Manipal University Jaipur, Rajasthan, India",
-        meta: "CGPA: 7.50",
+        date: "Jan 2024 - Jun 2024",
+        title: "Front-end Developer",
+        company: "Poodles Petcare Pvt Ltd",
+        meta: "Professional Experience",
         description:
-          "Completed B.Tech in Computer Science with a strong foundation in software development and practical project work.",
-        tags: ["Computer Science", "B.Tech", "2024 Graduate"]
-      }
-    ]
+          "Built clean, responsive layouts and reusable UI components, adding interactivity on top of static designs.",
+        bullets: [
+          "Connected front end to back end using Axios and REST APIs to fetch and display dynamic data.",
+          "Prototyped layouts with mock data before API integration.",
+        ],
+        tags: ["React", "Axios", "REST APIs"],
+      },
+    ],
   },
-  cta: {
-    title: "Ready to build something together?",
-    description:
-      "I'm currently open to frontend opportunities where I can contribute to modern web products, dashboards, and user-focused interfaces.",
-    button: {
-      label: "Send a Message",
-      href: "contact.html"
-    }
-  },
+  // Used by contact.html (contact page is currently not linked from the site)
   contact: {
     sectionLabel: "Get In Touch",
     title: "Let's Connect",
@@ -258,68 +170,68 @@ const portfolioData = {
         type: "email",
         label: "Email",
         value: "sutharkalpesh101@gmail.com",
-        href: "mailto:sutharkalpesh101@gmail.com"
+        href: "mailto:sutharkalpesh101@gmail.com",
       },
       {
         type: "phone",
         label: "Phone",
         value: "+91-8239269179",
-        href: "tel:+918239269179"
+        href: "tel:+918239269179",
       },
       {
         type: "linkedin",
         label: "LinkedIn",
         value: "linkedin.com/in/Kalpesh-Kumar",
-        href: "https://linkedin.com/in/Kalpesh-Kumar"
+        href: "https://linkedin.com/in/Kalpesh-Kumar",
       },
       {
         type: "github",
         label: "GitHub",
         value: "github.com/KalpeshKumar-09",
-        href: "https://github.com/KalpeshKumar-09"
+        href: "https://github.com/KalpeshKumar-09",
       },
       {
         type: "location",
         label: "Based in",
-        value: "Rajasthan, India (Open to Remote)"
-      }
+        value: "Rajasthan, India (Open to Remote)",
+      },
     ],
-    availability: "Available for new opportunities",
     inquiryOptions: [
       { value: "", label: "Select an option" },
       { value: "job", label: "Job Opportunity" },
       { value: "freelance", label: "Freelance Project" },
       { value: "collab", label: "Collaboration" },
-      { value: "other", label: "General Inquiry" }
+      { value: "other", label: "General Inquiry" },
     ],
     successTitle: "Message Sent!",
-    successMessage: "Thanks for reaching out. I'll get back to you within 24-48 hours."
+    successMessage:
+      "Thanks for reaching out. I'll get back to you within 24-48 hours.",
   },
   footer: {
+    kicker: "Open to frontend roles",
+    headline: "Let's work together.",
     links: [
       { label: "Home", href: "index.html#home" },
       { label: "About", href: "index.html#about" },
       { label: "Projects", href: "index.html#projects" },
-      { label: "Contact", href: "contact.html" }
     ],
     socials: [
       {
         type: "github",
         label: "GitHub",
-        href: "https://github.com/KalpeshKumar-09"
+        href: "https://github.com/KalpeshKumar-09",
       },
       {
         type: "linkedin",
         label: "LinkedIn",
-        href: "https://linkedin.com/in/Kalpesh-Kumar"
+        href: "https://linkedin.com/in/Kalpesh-Kumar",
       },
       {
         type: "email",
         label: "Email",
-        href: "mailto:sutharkalpesh101@gmail.com"
-      }
+        href: "mailto:sutharkalpesh101@gmail.com",
+      },
     ],
-    copyright:
-      "© 2026 Kalpesh Kumar. Built with HTML, CSS & JavaScript."
-  }
+    copyright: "© 2026 Kalpesh Kumar. Built with HTML, CSS & JavaScript.",
+  },
 };

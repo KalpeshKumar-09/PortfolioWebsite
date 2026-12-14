@@ -17,7 +17,7 @@ const portfolioData = {
     },
     secondaryCta: {
       label: "View Resume",
-      href: "https://drive.google.com/file/d/1zCwKJk9-YgCgd-8LtFmBvpXl39HSaKfg/view?usp=sharing",
+      href: "https://drive.google.com/file/d/1KHQ33QB3uT1RPC3wJUEpvxgBixRu6opA/view?usp=sharing",
     },
   },
   about: {
@@ -71,8 +71,7 @@ const portfolioData = {
           "Real-time visitor approval, staff entry/exit logs, SOS alerts, and society notices.",
         ],
         tags: ["React Native", "React.js", "TypeScript", "REST APIs"],
-        liveUrl:
-          "https://play.google.com/store/apps/details?id=com.securenestsn&hl=en_IN",
+        liveUrl: "",
         githubUrl: "#",
         badge: "Play Store",
         icon: "shield",
@@ -86,8 +85,7 @@ const portfolioData = {
           "REST APIs for listings, login/sign-up, applications, and real-time job alerts.",
         ],
         tags: ["React.js", "React Native", "TypeScript", "REST APIs"],
-        liveUrl:
-          "https://play.google.com/store/apps/details?id=com.careersetu&hl=en_IN",
+        liveUrl: "",
         githubUrl: "#",
         badge: "Play Store",
         icon: "grid",
@@ -100,8 +98,7 @@ const portfolioData = {
           "Online/offline sync with in-app file preview; files shareable via email and WhatsApp.",
         ],
         tags: ["React.js", "React Native", "TypeScript", "Offline Sync"],
-        liveUrl:
-          "https://play.google.com/store/apps/details?id=com.sales_manager&hl=en_IN",
+        liveUrl: "",
         githubUrl: "#",
         badge: "Play Store",
         icon: "cloud",
